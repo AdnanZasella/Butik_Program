@@ -1,4 +1,4 @@
-package se.chasacademy;
+package notifications;
 
 public class ConsoleSender implements MessageSender {
     @Override

@@ -1,4 +1,4 @@
-package se.chasacademy;
+package notifications;
 
 public class Notification {
     private final MessageSender sender;

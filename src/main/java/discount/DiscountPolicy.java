@@ -1,4 +1,4 @@
-package se.chasacademy;
+package discount;
 
 public class DiscountPolicy {
 

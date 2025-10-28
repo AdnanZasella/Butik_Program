@@ -1,6 +1,4 @@
-package se.chasacademy;
-
-import model.Cart;
+package model;
 
 import java.util.Scanner;
 

@@ -1,8 +1,7 @@
-package se.chasacademy;
+package model;
 
 import discount.DiscountPolicy;
-import model.Cart;
-import model.Receipt;
+import notifications.Notification;
 
 import java.util.Scanner;
 

@@ -1,7 +1,6 @@
-package se.chasacademy;
+package model;
 
-import model.Cart;
-import model.Product;
+import mockdata.PredefinedProducts;
 
 import java.util.List;
 import java.util.Scanner;

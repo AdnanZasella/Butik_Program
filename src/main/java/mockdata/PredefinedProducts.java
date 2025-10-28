@@ -1,4 +1,4 @@
-package se.chasacademy;
+package mockdata;
 
 import model.Product;
 

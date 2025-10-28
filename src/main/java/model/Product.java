@@ -1,4 +1,4 @@
-package se.chasacademy;
+package model;
 
 public class Product {
 
